@@ -1,0 +1,18 @@
+.todolist{
+    margin-top: 100px;
+    display: Flex;
+    flex-direction: column;
+    justify-content: center ;
+    align-items: center;
+}
+.box{
+    display: flex;
+    gap: 5px;
+}
+h1{
+    font-family:cursive;
+     margin-bottom: 10px;
+     color: Black;
+    margin-top: 100px;
+    font-size: 100px;
+}
